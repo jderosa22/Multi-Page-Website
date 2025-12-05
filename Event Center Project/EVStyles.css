@@ -1,0 +1,290 @@
+/* ===== Global Styles ===== */
+:root {
+  --color-bg: #f5fbff; /* Light blue background */
+  --color-primary: #00a8e8; /* Bright blue for primary elements */
+  --color-secondary: #ff6b6b; /* Vibrant red for accents */
+  --color-accent: #ffd166; /* Warm yellow for highlights */
+  --color-dark: #1b2a41; /* Dark blue for text */
+  --color-muted: #6c7a89; /* Muted gray for secondary text */
+  --radius-card: 14px; /* Border radius for cards */
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  background: var(--color-bg);
+  color: var(--color-dark);
+  line-height: 1.6;
+}
+/* Skip link (anchor link within page) */
+.skip-link {
+  position: absolute;
+  position: absolute;
+  top: 0;
+  left: -1000px;
+  padding: 0, 5rem 1rem;
+  background: var(--color-primary);
+  color: #fff;
+  z-index: 100;
+}
+.skip-link:focus {
+  left: 0.5px;
+  top: 0.5px;
+}
+/* ===== Layout: Header & Nav ===== */
+.site-header {
+  background: linear-gradient(
+    90deg,
+    var(--color-primary),
+    var(--color-secondary)
+  );
+  color: #fff;
+  padding: 1rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.logo-circle {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: #fff;
+  color: var(--color-dark);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+.site-header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+.tagline {
+  margin: 0;
+  font-size: 0.9rem;
+}
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+.main-nav a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 600;
+  padding: 0.5rem 0.8rem;
+  border-radius: 999px;
+}
+.main-nav a:hover,
+.main-nav a:focus {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+.main-nav a.active {
+  background: white;
+  color: var(--color-primary);
+}
+/* ===== Genereic Sections ===== */
+main {
+  padding: 2rem 3rem;
+}
+section {
+  margin-bottom: 3rem;
+}
+h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+h3 {
+  margin-top: 0;
+  color: var(--color-primary);
+}
+/* ===== Buttons ===== */
+.btn {
+  display: inline-block;
+  padding: 1rem 2rem;
+  border-radius: 999px;
+  border: 2px;
+  cursor: pointer;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+}
+.primary-btn {
+  background: transparent;
+  color: white;
+  color: white;
+}
+.btn:hover,
+.btn:focus {
+  opacity: 0.9;
+}
+/* ===== Hero Sections ===== */
+.hero,
+.about-hero,
+.events-hero {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  felx-wrap: wrap;
+}
+.hero-text {
+  flex: 1;
+}
+.hero-image {
+  flex: 1;
+}
+.hero-image img,
+.about-hero img,
+.events-hero img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: var(--radius-card);
+  border: 4px solid white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+/* ===== Event Cards ===== */
+.card-grid .event-card {
+  background: white;
+  border-radius: var(--radius-card);
+  padding: 1rem;
+  border: 1px solid rgba(, green, blue, alpha);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.info-card img {
+  margin-top: 1rem;
+  width: 100%;
+  border-radius: 10px;
+}
+/* ===== ID Selector Requirements ===== */
+#home-page .hero {
+  border-left: 6px solid var(--color-accent);
+  padding-left: 1rem;
+}
+/* ===== Booking Form Styles ===== */
+.booking-section{
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: var(--radius-card);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    margin: 0 auto;
+}
+.booking-form{
+    gap: 1rem;
+    margin-top: 1rem;
+}
+/* ===== Class selector requirements ===== */
+.form-row{
+    display: flex;
+    margin-bottom: 1rem;
+}
+label{
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+input, 
+textarea{
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    padding: 0.5rem;
+    font: inherit;
+}
+input:fpcus,
+textarea:focus{
+    outline: 2px solid var(--color-primary);
+}
+/* ===== Submit Button Styles ===== */
+.booking-form .btn{
+    justify-self: flex-start;
+}
+/* ===== About Page Styles ===== */
+.about-content{
+    display: grid;
+    grid-template-columns: auto;
+    gap: 2rem;
+}
+/* ===== Schedule Page Styles ===== */
+.table-wrapper{
+    overflow-x: auto;
+    background: white;
+    border-radius: var(--radius-card);
+    padding: 1rem;
+    border: 2px solid rgba(0, 0, 0, 0.1);
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+
+
+}
+th, 
+td{
+    padding: 0.75rem;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+th{
+    background-color: var(--color-primary);
+    color: white;
+}
+tbody tr:hover{
+    background: #e9f6ff;
+
+}
+/* ===== footer styles ===== */
+.site-footer{
+    background: var(--color-dark);
+    color: white;
+    text-align: center;
+    padding: 1rem 2rem;
+
+}
+.footer-links a{
+    color: white;
+    margin: 0 1rem;
+    text-decoration: none;
+}
+.footer-links a:hover,
+.footer-links a:focus{
+    text-decoration: underline;
+}
+/* ===== Responsive Styles ===== */
+@media (max-width: 768px){
+    .site-header{
+        text-align: center;
+    }
+    .main-nav ul{
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    .hero,
+    .about-hero,
+    .events-hero{
+        flex-direction: column;
+    }
+    .booking-form{
+        display: grid;
+    }
+    table{
+        min-width: 100%;
+    }
+        
+
+

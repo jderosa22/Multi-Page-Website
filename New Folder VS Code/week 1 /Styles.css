@@ -1,0 +1,35 @@
+.first-article {
+  border: 1px solid gold;
+  background-color: green;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+.second-article {
+  background-color: yellow;
+  color: black;
+  border: 3px solid black;
+  font-family: "Courier New", "Courier New", Courier, monospace;
+}
+
+.first-h2 {
+  color: yellow;
+}
+.second-h2 {
+  color: blue;
+}
+
+.third-article {
+  background-color: lightcoral;
+  border: 3px dotted;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+body {
+  background-color: lightgray;
+}
+
+.fancy-button {
+  border: 3px solid black;
+  font-size: 20px;
+  background-color: aqua;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  border-radius: 20px;
+}
